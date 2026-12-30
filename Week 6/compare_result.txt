@@ -1,0 +1,10 @@
+benchmark   tool     host(s)   sim(ms)      IPC  output
+matrix_mul  QEMU       0.013         -        -       -
+matrix_mul  L1         13.91     4.690    1.555      OK
+matrix_mul  L1+L2      15.27     4.710    1.548      OK
+sorting     QEMU       0.021         -        -       -
+sorting     L1         10.70     3.656    0.995      OK
+sorting     L1+L2       9.40     3.223    1.128      OK
+encryption  QEMU       0.030         -        -       -
+encryption  L1        130.83    46.052    1.708      OK
+encryption  L1+L2     134.33    47.287    1.663      OK
